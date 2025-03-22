@@ -313,7 +313,6 @@ class TranslationRepositoryImpl @Inject constructor(
 
 - [[The Clean Architecture by Robert C. Martin](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
 - [[Android Architecture Components](https://developer.android.com/topic/libraries/architecture)](https://developer.android.com/topic/libraries/architecture)
-- [[Eko Translate Architecture Decisions](https://claude.ai/chat/Architecture-Decisions.md)](Architecture-Decisions.md)
 
 ---
 
