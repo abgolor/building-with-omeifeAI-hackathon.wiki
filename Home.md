@@ -45,11 +45,5 @@ If you encounter any issues during setup:
 - Check that you have granted all necessary permissions
 - Verify your internet connection is working
 - Try restarting the app if translations aren't loading
-
-## Next Steps
-Now that you're set up, explore these features:
-- [Basic Translation](Basic-Translation.md) - Learn more translation techniques
-- [Advanced Features](Advanced-Features.md) - Discover additional functionality
-- [Troubleshooting](Troubleshooting.md) - Solutions to common issues
 ---
 *If you need further assistance, please [open an issue](https://github.com/abgolor/building-with-omeifeAI-hackathon/issues) on our GitHub repository.*
