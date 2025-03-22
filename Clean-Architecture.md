@@ -6,7 +6,7 @@ Eko Translate implements Clean Architecture principles to ensure the application
 
 Clean Architecture organizes code into concentric layers, with dependencies pointing inward:
 
-![Clean Architecture Diagram](./images/clean-architecture-diagram.png)
+![Clean Architecture Diagram](https://github.com/abgolor/building-with-omeifeAI-hackathon/images/clean-architecture-diagram.png)
 
 Eko Translate follows a four-layer implementation:
 
